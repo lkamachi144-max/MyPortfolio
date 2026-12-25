@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f0ff;
+    color: #30205f;
+    line-height: 1.6;
+    text-align: center;
+}
+
+header {
+    background: white;
+    padding: 20px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+header h2 {
+    color: #7138b5;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: #6332a5;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #bd72e8;
+}
+
+section {
+    background: white;
+    margin: 25px 15px;
+    padding: 35px 20px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #e0d5f5;
+}
+
+section h1 {
+    color: #7138b5;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+section h2 {
+    color: #914ed0;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+#home {
+    padding: 60px 20px;
+    background: linear-gradient(
+        135deg, #eee3ff, #ffffff
+    );
+}
+
+#home h1 {
+    font-size: 35px;
+}
+
+#skills p {
+    color: #7138b5;
+}
+#projects {
+    background: white;
+}
+
+.project-card {
+    background: #f5f0ff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    border: 1px solid #d9c4f5;
+}
+
+.project-card h3 {
+    color: #7138b5;
+}
+
+#contact {
+    background: #7138b5;
+    color: white;
+    padding: 40px 20px;
+    border-radius: 20px;
+}
+
+#contact h2 {
+    color: white;
+}
+@media (max-width: 400px) {
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    section h1 {
+        font-size: 27px;
+    }
+}
+/* Skills Card Design */
+
+#skills {
+    background: #ffffff;
+    padding: 40px 20px;
+}
+
+#skills p {
+    display: inline-block;
+    background: #f0e5ff;
+    color: #7138b5;
+    padding: 12px 22px;
+    margin: 10px;
+    border-radius: 12px;
+    font-weight: bold;
+    border: 1px solid #d9c4f5;
+    transition: 0.3s;
+}
+
+#skills p:hover {
+    background: #7138b5;
+    color: white;
+    transform: translateY(-5px);
+}
+/* Project Cards Design */
+
+#projects {
+    background: #eee3ff;
+    padding: 40px 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 18px;
+    border: 1px solid #d9c4f5;
+    box-shadow: 0 5px 15px #d9c4f5;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px #c5a9eb;
+}
+
+.project-card h3 {
+    color: #7138b5;
+    margin-bottom: 10px;
+}
+/* Footer Design */
+
+footer {
+    background: #7138b5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+footer p {
+    margin: 5px;
+}
